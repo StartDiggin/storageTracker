@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		D47D3DDB2E7CB2F200D4E1B7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D47D3DC42E7CB2F000D4E1B7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D47D3DCB2E7CB2F000D4E1B7;
+			remoteInfo = storageTracker;
+		};
+		D47D3DE52E7CB2F200D4E1B7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D47D3DC42E7CB2F000D4E1B7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D47D3DCB2E7CB2F000D4E1B7;
+			remoteInfo = storageTracker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D47D3DCC2E7CB2F000D4E1B7 /* storageTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = storageTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D47D3DDA2E7CB2F200D4E1B7 /* storageTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = storageTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D47D3DE42E7CB2F200D4E1B7 /* storageTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = storageTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D47D3DCE2E7CB2F000D4E1B7 /* storageTracker */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = storageTracker;
+			sourceTree = "<group>";
+		};
+		D47D3DDD2E7CB2F200D4E1B7 /* storageTrackerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = storageTrackerTests;
+			sourceTree = "<group>";
+		};
+		D47D3DE72E7CB2F200D4E1B7 /* storageTrackerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = storageTrackerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D47D3DC92E7CB2F000D4E1B7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D47D3DD72E7CB2F200D4E1B7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D47D3DE12E7CB2F200D4E1B7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D47D3DC32E7CB2F000D4E1B7 = {
+			isa = PBXGroup;
+			children = (
+				D47D3DCE2E7CB2F000D4E1B7 /* storageTracker */,
+				D47D3DDD2E7CB2F200D4E1B7 /* storageTrackerTests */,
+				D47D3DE72E7CB2F200D4E1B7 /* storageTrackerUITests */,
+				D47D3DCD2E7CB2F000D4E1B7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D47D3DCD2E7CB2F000D4E1B7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D47D3DCC2E7CB2F000D4E1B7 /* storageTracker.app */,
+				D47D3DDA2E7CB2F200D4E1B7 /* storageTrackerTests.xctest */,
+				D47D3DE42E7CB2F200D4E1B7 /* storageTrackerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D47D3DCB2E7CB2F000D4E1B7 /* storageTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D47D3DEE2E7CB2F200D4E1B7 /* Build configuration list for PBXNativeTarget "storageTracker" */;
+			buildPhases = (
+				D47D3DC82E7CB2F000D4E1B7 /* Sources */,
+				D47D3DC92E7CB2F000D4E1B7 /* Frameworks */,
+				D47D3DCA2E7CB2F000D4E1B7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D47D3DCE2E7CB2F000D4E1B7 /* storageTracker */,
+			);
+			name = storageTracker;
+			packageProductDependencies = (
+			);
+			productName = storageTracker;
+			productReference = D47D3DCC2E7CB2F000D4E1B7 /* storageTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D47D3DD92E7CB2F200D4E1B7 /* storageTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D47D3DF12E7CB2F200D4E1B7 /* Build configuration list for PBXNativeTarget "storageTrackerTests" */;
+			buildPhases = (
+				D47D3DD62E7CB2F200D4E1B7 /* Sources */,
+				D47D3DD72E7CB2F200D4E1B7 /* Frameworks */,
+				D47D3DD82E7CB2F200D4E1B7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D47D3DDC2E7CB2F200D4E1B7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D47D3DDD2E7CB2F200D4E1B7 /* storageTrackerTests */,
+			);
+			name = storageTrackerTests;
+			packageProductDependencies = (
+			);
+			productName = storageTrackerTests;
+			productReference = D47D3DDA2E7CB2F200D4E1B7 /* storageTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D47D3DE32E7CB2F200D4E1B7 /* storageTrackerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D47D3DF42E7CB2F200D4E1B7 /* Build configuration list for PBXNativeTarget "storageTrackerUITests" */;
+			buildPhases = (
+				D47D3DE02E7CB2F200D4E1B7 /* Sources */,
+				D47D3DE12E7CB2F200D4E1B7 /* Frameworks */,
+				D47D3DE22E7CB2F200D4E1B7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D47D3DE62E7CB2F200D4E1B7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D47D3DE72E7CB2F200D4E1B7 /* storageTrackerUITests */,
+			);
+			name = storageTrackerUITests;
+			packageProductDependencies = (
+			);
+			productName = storageTrackerUITests;
+			productReference = D47D3DE42E7CB2F200D4E1B7 /* storageTrackerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D47D3DC42E7CB2F000D4E1B7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					D47D3DCB2E7CB2F000D4E1B7 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					D47D3DD92E7CB2F200D4E1B7 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = D47D3DCB2E7CB2F000D4E1B7;
+					};
+					D47D3DE32E7CB2F200D4E1B7 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = D47D3DCB2E7CB2F000D4E1B7;
+					};
+				};
+			};
+			buildConfigurationList = D47D3DC72E7CB2F000D4E1B7 /* Build configuration list for PBXProject "storageTracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D47D3DC32E7CB2F000D4E1B7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D47D3DCD2E7CB2F000D4E1B7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D47D3DCB2E7CB2F000D4E1B7 /* storageTracker */,
+				D47D3DD92E7CB2F200D4E1B7 /* storageTrackerTests */,
+				D47D3DE32E7CB2F200D4E1B7 /* storageTrackerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D47D3DCA2E7CB2F000D4E1B7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D47D3DD82E7CB2F200D4E1B7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D47D3DE22E7CB2F200D4E1B7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D47D3DC82E7CB2F000D4E1B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D47D3DD62E7CB2F200D4E1B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D47D3DE02E7CB2F200D4E1B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D47D3DDC2E7CB2F200D4E1B7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D47D3DCB2E7CB2F000D4E1B7 /* storageTracker */;
+			targetProxy = D47D3DDB2E7CB2F200D4E1B7 /* PBXContainerItemProxy */;
+		};
+		D47D3DE62E7CB2F200D4E1B7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D47D3DCB2E7CB2F000D4E1B7 /* storageTracker */;
+			targetProxy = D47D3DE52E7CB2F200D4E1B7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D47D3DEC2E7CB2F200D4E1B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D47D3DED2E7CB2F200D4E1B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D47D3DEF2E7CB2F200D4E1B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = storageTracker/storageTracker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = GonzoRecipes.storageTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D47D3DF02E7CB2F200D4E1B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = storageTracker/storageTracker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = GonzoRecipes.storageTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D47D3DF22E7CB2F200D4E1B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = GonzoRecipes.storageTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/storageTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/storageTracker";
+			};
+			name = Debug;
+		};
+		D47D3DF32E7CB2F200D4E1B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = GonzoRecipes.storageTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/storageTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/storageTracker";
+			};
+			name = Release;
+		};
+		D47D3DF52E7CB2F200D4E1B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = GonzoRecipes.storageTrackerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = storageTracker;
+			};
+			name = Debug;
+		};
+		D47D3DF62E7CB2F200D4E1B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = GonzoRecipes.storageTrackerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = storageTracker;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D47D3DC72E7CB2F000D4E1B7 /* Build configuration list for PBXProject "storageTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D47D3DEC2E7CB2F200D4E1B7 /* Debug */,
+				D47D3DED2E7CB2F200D4E1B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D47D3DEE2E7CB2F200D4E1B7 /* Build configuration list for PBXNativeTarget "storageTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D47D3DEF2E7CB2F200D4E1B7 /* Debug */,
+				D47D3DF02E7CB2F200D4E1B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D47D3DF12E7CB2F200D4E1B7 /* Build configuration list for PBXNativeTarget "storageTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D47D3DF22E7CB2F200D4E1B7 /* Debug */,
+				D47D3DF32E7CB2F200D4E1B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D47D3DF42E7CB2F200D4E1B7 /* Build configuration list for PBXNativeTarget "storageTrackerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D47D3DF52E7CB2F200D4E1B7 /* Debug */,
+				D47D3DF62E7CB2F200D4E1B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D47D3DC42E7CB2F000D4E1B7 /* Project object */;
+}
